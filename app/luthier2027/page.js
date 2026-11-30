@@ -11,7 +11,7 @@ export default function Luthier2027() {
   return (
     <>
       <Navbar />
-      <style jsx>{`
+      <style>{`
       .exhibitor-directory {
         --xd-text: inherit;
         --xd-muted: #5f6b77;
