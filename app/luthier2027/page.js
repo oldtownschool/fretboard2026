@@ -176,28 +176,28 @@ export default function Luthier2027() {
           <p className="italic text-sm leading-relaxed">* asterisk indicates sponsor</p>
 
 
-          <section class="exhibitor-directory" id="exhibitor-directory" data-source="https://evm.fretboardsummit.org/exhibitors.json">
+          <section className="exhibitor-directory" id="exhibitor-directory" data-source="https://evm.fretboardsummit.org/exhibitors.json">
             <h1>Exhibitors</h1>
 
-            <div class="xd-filters" hidden>
-              <label class="xd-search">Search exhibitors
+            <div className="xd-filters" hidden>
+              <label className="xd-search">Search exhibitors
                 <input type="search" id="xd-q" placeholder="Company name" autoComplete="off"></input>
               </label>
               <label>Product category
                 <select id="xd-cat"><option value="">All categories</option></select>
               </label>
-              <label class="xd-room-filter">Room
+              <label className="xd-room-filter">Room
                 <select id="xd-room"><option value="">All rooms</option></select>
               </label>
             </div>
 
-            <p class="xd-summary" hidden>
+            <p className="xd-summary" hidden>
               <span id="xd-count" aria-live="polite"></span>
-              <button type="button" class="xd-clear" id="xd-clear" hidden>Clear filters</button>
+              <button type="button" className="xd-clear" id="xd-clear" hidden>Clear filters</button>
             </p>
 
-            <ul class="xd-list" id="xd-list"></ul>
-            <p class="xd-message" id="xd-message">Loading exhibitors…</p>
+            <ul className="xd-list" id="xd-list"></ul>
+            <p className="xd-message" id="xd-message">Loading exhibitors…</p>
           </section>
 
           
