@@ -52,7 +52,7 @@ const handbill = localFont({
 });
 
 export const metadata = {
-  title: "Fretboard Summit 2026",
+  title: "Fretboard Summit 2027",
   description:
     "A THREE-DAY GUITAR FESTIVAL FROM THE FRETBOARD JOURNAL AND OLD TOWN SCHOOL",
 };
