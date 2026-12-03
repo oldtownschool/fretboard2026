@@ -148,6 +148,9 @@ export default function Home() {
           </button>
         </a>
 
+
+        
+
         {/* 4 square grid */}
 
         <div className="block sm:flex sm:flex-row mt-10 max-w-5xl p-2 sm:p-0">
@@ -196,6 +199,9 @@ export default function Home() {
               </button>
             </a>
           </div>
+
+
+          
           
           {/* <div className="w-full sm:flex-col sm:flex sm:w-2/4 m-0 mt-4 sm:m-2 p-4 bg-[#F0E5D1] text-center text-[#322D25]">
             <div className="flex justify-center">
@@ -262,6 +268,17 @@ export default function Home() {
             Buy Tickets
           </button>
         </a>
+
+        <iframe
+            className="mb-8"
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/H3Vss0RLiQY"
+            title="Fretboard Summit"
+            frameBorder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowFullScreen
+          ></iframe>
 
         {/* <div className="text-6xl w-full max-w-5xl items-center font-aurochs font-thin">
           Aurochs (thin)
